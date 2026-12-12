@@ -20,7 +20,8 @@ Calcula la viabilidad previa en régimen de Caja Blanca (`A_viable = C * E`) y a
 ## Uso rápido
 
 ```bash
-python eca_guard.py ```
+python eca_guard.py
+```
 
 
 ## Archivo en Zenodo y documentación complementaria
