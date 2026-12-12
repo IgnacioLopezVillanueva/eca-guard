@@ -11,7 +11,7 @@ Calcula la viabilidad previa en régimen de Caja Blanca (`A_viable = C * E`) y a
 - **`FRENAR`**: coherencia baja (`C < 0.40`), **Cero Absoluto** (`0.0` en `E` o `C`), o acción crítica marcada.
 - **`INERCIA_NULA`**: **Estado Nulo** (`None` en `E` o `C`) cuando falta telemetría o el canal está inactivo, sin castigar como fallo destructivo.
 
-- ## Qué no hace
+## Qué no hace
 
 - No verifica la verdad factual ni detecta alucinaciones sin duda previa: un modelo puede inventar un dato y exponerlo con alta seguridad aparente.
 - La coherencia `C` estimada desde logprobs mide confianza o fluidez de salida, no coherencia en sentido ECA ni correspondencia con lo real.
