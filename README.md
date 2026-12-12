@@ -21,3 +21,12 @@ Calcula la viabilidad previa en régimen de Caja Blanca (`A_viable = C * E`) y a
 
 ```bash
 python eca_guard.py
+
+
+## Archivo en Zenodo y documentación complementaria
+
+* **Controlador preventivo (`eca_guard.py`):** DOI `10.5281/zenodo.25121118` · Licencia `CC BY-NC 4.0`
+* **Conector para agentes LLM (`ejemplo_agente_llm.py`):** DOI `10.5281/zenodo.25122350` · Licencia `CC BY-NC 4.0`
+* **Nota técnica complementaria (alcance, límites y calibración):** DOI `10.5281/zenodo.25124599` · `https://zenodo.org/records/25124599` · Licencia `CC BY 4.0`
+
+Web del proyecto: https://ignaciolopezvillanueva.github.io/eca-guard/
