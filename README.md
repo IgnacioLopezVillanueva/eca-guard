@@ -21,6 +21,23 @@ Calcula la viabilidad previa en régimen de Caja Blanca (`A_viable = C * E`) y a
 
 Límites, alcance y complementos en detalle: Nota técnica complementaria, DOI `10.5281/zenodo.25124599` · https://zenodo.org/records/25124599
 
+Alcance del motor e integración (Nota para desarrolladores)
+
+eca-guard es un controlador preventivo ligero y sin dependencias externas, diseñado para actuar como freno de seguridad operativo (circuit breaker) antes de que un agente responda, ejecute acciones críticas o modifique su propia configuración.
+
+## Qué resuelve eca-guard por sí solo (eca_guard.py)
+
+• Control determinista de viabilidad: Evalúa la relación entre capacidad/estructura (E) y coherencia interna (C) con coste computacional prácticamente nulo.
+• Amortiguación de recursos (\(d_{t}\)): Suaviza la respuesta del sistema ante la caída de recursos disponibles (R), evitando cortes abruptos o comportamientos erráticos.
+• Tolerancia a telemetría ausente: Distingue entre la falta de medición (None → INERCIA_NULA) y el colapso operativo (0.0 → FRENAR), evitando falsos bloqueos.
+• Bloqueo humano obligatorio: Exige confirmación explícita antes de aplicar cambios críticos o ejecutar acciones sensibles.
+
+## Qué corresponde calibrar en la integración (ejemplo_agente_llm.py)
+
+El archivo ejemplo_agente_llm.py es un conector de referencia para mostrar cómo alimentar el motor con una API estándar. En un entorno de producción, el ingeniero de integración debe adaptar y calibrar los sensores según su arquitectura:
+• Cálculo de coherencia (C): El ejemplo utiliza la media de logprobs como demostración básica. Dado que distintos modelos tienen distintas calibraciones de probabilidad (y algunos no exponen logprobs), el equipo integrador debe ajustar este sensor (p. ej., usando percentiles bajos, entropía top-k, heurísticas propias o métricas del framework utilizado).
+• Escala de recursos (E y R) y umbrales (θ, w, λ): Deben ajustarse al límite real de contexto, latencia o presupuesto de tokens del modelo desplegado.
+• Verificación factual: eca-guard regula estabilidad operativa y preventivo-estructural; no sustituye a sistemas de verificación externa (como RAG o validadores de esquemas) para detectar errores de contenido.
 
 ## Reglas clave heredadas de Ignición v3 y v4
 
