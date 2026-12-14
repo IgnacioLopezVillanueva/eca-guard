@@ -70,6 +70,7 @@ El bloque de prueba incluye los casos de oscilación contra deriva: la oscilaci�
 * **Controlador preventivo (`eca_guard.py`) 1.2.0:** DOI `10.5281/zenodo.25181499` · https://zenodo.org/records/25181499 · Licencia `CC BY-NC 4.0`
 * **Conector para agentes LLM (`ejemplo_agente_llm.py`) 1.2.0:** DOI `10.5281/zenodo.25182563` · https://zenodo.org/records/25182563 · Licencia `CC BY-NC 4.0`
 * **Nota técnica complementaria (alcance, límites y complementos) 1.2.0:** DOI `10.5281/zenodo.25183029` · https://zenodo.org/records/25183029 · Licencia `CC BY 4.0`
+* **Script de verificación y reproducibilidad (`verificacion_articulo.py`) 1.2.0:** DOI `10.5281/zenodo.25192706` · https://zenodo.org/records/25192706 · Licencia `CC BY-NC 4.0`
 
 Uso comercial en producción del código requiere permiso del autor (CC BY-NC). Probar y testar sin fines comerciales, libre citando al autor.
 
